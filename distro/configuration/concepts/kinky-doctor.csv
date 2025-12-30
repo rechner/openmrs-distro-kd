@@ -1,0 +1,10 @@
+Uuid,Void/Retire,Same as mappings,Fully specified name:en,Fully specified name:fr,Short name:en,Short name:fr,Description:en,Description:fr,Data class,Data type,Answers,Members,Units,Allow decimal,Absolute low,_version:1,_order:1001
+6f507fd0-3a4c-4407-a6e0-cdcab4ef1c77,,,Erect penis length (cm),,,,,,Finding,Numeric,,,,,0,,
+493f1c9a-0e6e-41bc-b162-03eb60547db2,,,Erect penis girth (cm),,,,,,Finding,Numeric,,,,,0,,
+b5eba482-01fd-4054-994e-93da77df7652,,,Flacid penis length (cm),,,,,,Finding,Numeric,,,,,0,,
+244edb84-4310-4a16-8521-11a5342227d9,,,Flacid penis girth (cm),,,,,,Finding,Numeric,,,,,0,,
+6baf0210-74f0-4b71-a2b4-b967a74799d2,,,Erect penis volume (mL),,,,,,Finding,Numeric,,,,,0,,
+47295b47-de30-45b5-a50e-0b01f32371f6,,,Flacid penis volume (mL),,,,,,Finding,Numeric,,,,,0,,
+f9a05832-c3c4-4a2b-b330-1f965a343121,,,Non-bone-pressed measurement,,,,,,Misc,N/A,,,,,,,
+2c712523-95d6-40c0-a14f-6f347ddc2c0b,,,Bone-pressed measurement,,,,,,Misc,N/A,,,,,,,
+b1537812-10e5-4dc9-b32e-a0f9daf8d5ec,,,Erect penis length measurement type,,,,,,Question,Coded,Bone-pressed measurement;Non-bone-pressed measurement,,,,,,

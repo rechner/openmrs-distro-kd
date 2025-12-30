@@ -27,7 +27,7 @@ RUN mvn $MVN_ARGS_SETTINGS clean
 
 ### Run Stage
 # Replace '2.7.x' with the exact version of openmrs-core built for production (if available)
-FROM openmrs/openmrs-core:2.8.x-amazoncorretto-21
+FROM openmrs/openmrs-core:2.8.0-amazoncorretto-21
 
 # Do not copy the war if using the correct openmrs-core image version
 COPY --from=dev /openmrs/distribution/openmrs_core/openmrs.war /openmrs/distribution/openmrs_core/
@@ -36,3 +36,5 @@ COPY --from=dev /openmrs/distribution/openmrs-distro.properties /openmrs/distrib
 COPY --from=dev /openmrs/distribution/openmrs_modules /openmrs/distribution/openmrs_modules
 COPY --from=dev /openmrs/distribution/openmrs_owas /openmrs/distribution/openmrs_owas
 COPY --from=dev  /openmrs/distribution/openmrs_config /openmrs/distribution/openmrs_config
+
+COPY distro/configuration/concepts/*.csv /openmrs/distribution/concepts/

@@ -1,0 +1,114 @@
+{
+  "encounterType": "d7151f82-c1f3-4152-a605-2f9ea7414a79",
+  "name": "Penis volume measurement",
+  "processor": "EncounterFormProcessor",
+  "referencedForms": [],
+  "uuid": "eaeb20c3-901b-452a-9bd0-76067644a8c1",
+  "version": "1.0",
+  "pages": [
+    {
+      "label": "Penis measurements",
+      "sections": [
+        {
+          "label": "Erect measurement",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "01de71ba-1f9d-423b-9fd9-160da994ebb0",
+                "min": "0"
+              },
+              "id": "erectPenisLength",
+              "label": "Erect penis length (cm)",
+              "questionInfo": "Erect penis length in cm. Penis should be fully hard. Length should be measured using a ruler (or other similar tool, such as a tailor's tape) along the top of member, pressed comfortably against the pubic pone (bone-pressed). Do not press the ruler below the pubic bone. Should not cause discomfort. If pt has strong or moderate curve, either gently straighten the curve, use a piece of string that goes along the top following the curve, or disregard the curve completely."
+            },
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "6d95a46f-2559-461b-8233-4fc972d5b7c3",
+                "min": "0"
+              },
+              "id": "erectPenisGirth",
+              "label": "Erect penis girth (cm)",
+              "questionInfo": "Erect penis girth in cm. Penis should be fully hard. Girth (circumference) can be measured using a tailor's tape, a string, or a strip of paper wrapped around the penis. There is not a clear consensus if it should be measured along the base, along the middle or an average of the two, so feel free to use any of those measurements, but do not measure it along the glans/head."
+            },
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "9ec538db-2dfb-4c00-8ded-ee63b151af8f",
+                "calculate": {
+                  "calculateExpression": "((0.9 * erectPenisLength * 3.141596) * (erectPenisGirth / (2 * 3.141596)) ** 2).toFixed(2)"
+                },
+                "min": "0"
+              },
+              "id": "erectPenisVolume",
+              "label": "Erect penis volume (mL)"
+            },
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "cabeff66-a95e-4405-b447-d2a0e5d603b2",
+                "answers": [
+                  {
+                    "concept": "4c5f048c-4d5c-469d-ae94-45f01dafc787",
+                    "label": "Bone-pressed measurement"
+                  },
+                  {
+                    "concept": "891b157e-dca5-4a7b-9484-0b79b777cf82",
+                    "label": "Non-Bone-Pressed measurement"
+                  }
+                ]
+              },
+              "id": "erectLengthMeasurementType",
+              "label": "Erect length measurement type"
+            }
+          ]
+        },
+        {
+          "label": "Flacid measurement",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "6b37aa0b-e134-442e-b34b-4957b530fce9",
+                "min": "0"
+              },
+              "id": "flacidPenisLength",
+              "label": "Flacid penis length (cm)"
+            },
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "fed1f9d3-586d-4f22-9018-9fc0598a3e16",
+                "min": "0"
+              },
+              "id": "flacidPenisGirth",
+              "label": "Flacid penis girth (cm)"
+            },
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "calculate": {
+                  "calculateExpression": "((0.9 * flacidPenisLength * 3.141596) * (flacidPenisGirth / (2 * 3.141596)) ** 2).toFixed(2)"
+                },
+                "concept": "d390906d-5bf4-407c-a587-2cac78e2b828"
+              },
+              "id": "flacidPenisVolume",
+              "label": "Flacid penis volume (mL)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "description": "Penis Volume Measurement"
+}
